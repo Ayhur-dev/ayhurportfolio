@@ -1,0 +1,67 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: "Djore Demo";
+  src: url("./assets/fonts/Djore Demo.otf") format("opentype");
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Naru Sans Demo';
+  src: url('./assets/fonts/Naru Sans Demo.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Wranger';
+  src: url('./assets/fonts/wranger.otf') format('opentype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Swanley Free';
+  src: url('./assets/fonts/Swanley Free.otf') format('opentype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Hamburg Signature';
+  src: url('./assets/fonts/Hamburg Signature.otf') format('opentype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #141414;
+  color: #f3f4f6;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  overflow-x: hidden;
+}
+
+.font-djore {
+  font-family: "Djore Demo", sans-serif;
+}
+
+.font-naru {
+  font-family: "Naru Sans Demo", sans-serif;
+}
+
+.font-wranger {
+  font-family: 'Wranger', sans-serif;
+}
+
+

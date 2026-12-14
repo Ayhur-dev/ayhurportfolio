@@ -5,6 +5,7 @@ import {
   useScroll,
   useMotionValueEvent,
 } from "framer-motion";
+import profile from "../assets/back-min.png";
 
 const Navbar = () => {
   const [isOpen, setIsOpen] = useState(false);
@@ -65,7 +66,7 @@ const Navbar = () => {
         >
           <div className="flex items-center gap-3">
             <img
-              src="/src/assets/back-min.png"
+              src={profile}
               alt="Profile"
               className="w-8 h-8 rounded-full object-cover"
             />
@@ -102,7 +103,7 @@ const Navbar = () => {
         >
           <div className="flex items-center gap-3">
             <img
-              src="/src/assets/back-min.png"
+              src={profile}
               alt="Profile"
               className="w-8 h-8 rounded-full object-cover"
             />

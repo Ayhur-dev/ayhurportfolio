@@ -2,9 +2,10 @@
 
 @font-face {
   font-family: "Djore Demo";
-  src: url("./assets/fonts/Djore Demo.otf") format("opentype");
+  src: url("./assets/fonts/djore-demo.otf") format("opentype");
   font-weight: normal;
   font-style: normal;
+  font-display: swap;
 }
 
 @font-face {
